@@ -1,0 +1,17 @@
+{
+  "name": "@monorepo/web",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@monorepo/ui": "workspace:*",
+    "@monorepo/utils": "workspace:*"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "Web 应用示例"
+}

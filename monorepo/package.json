@@ -1,0 +1,11 @@
+{
+  "name": "monorepo",
+  "version": "1.0.0",
+  "description": "pnpm monorepo 示例项目",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --F @monorepo/web dev",
+    "dev:web": "pnpm --filter @monorepo/web dev",
+    "clean": "pnpm -r exec rm -rf node_modules && rm -rf node_modules"
+  }
+}

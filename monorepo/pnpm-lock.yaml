@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  apps/web:
+    dependencies:
+      '@monorepo/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      '@monorepo/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  packages/ui: {}
+
+  packages/utils: {}
